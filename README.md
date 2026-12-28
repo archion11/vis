@@ -37,7 +37,7 @@
 ## Usage
 
 1. Copy the contents of the [themes/](./themes) directory to `~/.config/vis/themes`.
-2. Put this code into `~/.config/vis/visrc.lua` (make sure to replace ${flavor} with your desired flavor):
+2. Put this code into `~/.config/vis/visrc.lua` (make sure to replace `${flavor`} with your desired flavor):
 
 ```lua
 vis.events.subscribe(vis.events.INIT, function() 
